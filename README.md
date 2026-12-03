@@ -8,9 +8,9 @@ A [make.fun](https://make.fun) entry for the **Drama Queen Houseplant** bounty (
 
 ## The line
 
-> You watered the plastic plant on the shelf twice this week. The plastic one. I am alive, and I am dying.
+> You watered the plastic plant twice this week. The fake one. I have real roots, real thirst, and a real funeral to plan.
 
-104 characters — inside the gate of 1–140 characters.
+120 characters — inside the gate of 1–140 characters.
 
 ## How it works
 
